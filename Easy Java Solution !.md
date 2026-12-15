@@ -20,9 +20,21 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(n)
 
-### Accepted Solutions (4)
+### Accepted Solutions (5)
 
 #### Solution 1 (Python)
+
+- **Submitted:** 2026-12-15 22:09:06
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+class Solution:
+    def countDistinct(self, arr: list[int]) -> int:
+        return len(set(arr))
+```
+
+#### Solution 2 (Python)
 
 - **Submitted:** 2026-12-08 21:51:51
 - **Status:** Correct
@@ -34,7 +46,7 @@ class Solution:
         return len(set(arr))
 ```
 
-#### Solution 2 (Python)
+#### Solution 3 (Python)
 
 - **Submitted:** 2026-10-05 19:12:56
 - **Status:** Correct
@@ -78,7 +90,7 @@ class Solution {
 }
 ```
 
-#### Solution 3 (Python)
+#### Solution 4 (Python)
 
 - **Submitted:** 2026-09-30 22:16:54
 - **Status:** Correct
@@ -122,7 +134,7 @@ class Solution {
 }
 ```
 
-#### Solution 4 (Python)
+#### Solution 5 (Python)
 
 - **Submitted:** 2026-09-29 18:28:15
 - **Status:** Correct
@@ -146,4 +158,4 @@ class Solution {
 }
 ```
 
-*Generated on: 12/8/2026, 9:52:20 PM*
+*Generated on: 12/15/2026, 10:11:24 PM*
