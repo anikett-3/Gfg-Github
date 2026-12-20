@@ -21,9 +21,36 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(n)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Python)
+
+- **Submitted:** 2026-12-20 23:31:27
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+class Solution:
+    def findDiff(self, arr):
+        # code here
+    
+        freq_dict = {}
+        
+        for i in arr:
+            freq_dict[i] = freq_dict.get(i,0)+1
+            
+            
+        # a = max(freq_dict.values()) 
+        # b = min(freq_dict.values())
+        # sub = a-b 
+        
+        
+        sub = max(freq_dict.values()) - min(freq_dict.values())
+    
+        return sub
+```
+
+#### Solution 2 (Python)
 
 - **Submitted:** 2026-12-18 23:21:38
 - **Status:** Correct
@@ -50,4 +77,4 @@ class Solution:
         return sub
 ```
 
-*Generated on: 12/18/2026, 11:22:07 PM*
+*Generated on: 12/20/2026, 11:31:57 PM*
