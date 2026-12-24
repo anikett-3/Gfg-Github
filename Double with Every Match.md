@@ -1,6 +1,6 @@
 ## 01. Double with Every Match
 
-The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/doubling-the-value4859/1)
+The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/doubling-the-value4859/1?source=explore)
 
 ### Problem Description
 
@@ -33,9 +33,24 @@ b = 3, arr[] = [1, 2, 3, 4, 8]
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Python)
+
+- **Submitted:** 2026-12-24 22:51:27
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+class Solution:
+    def solve(self, b: int, arr: list[int]) -> int:
+        for num in arr:
+            if num == b:
+                b *= 2
+        return b
+```
+
+#### Solution 2 (Python)
 
 - **Submitted:** 2026-12-01 10:48:40
 - **Status:** Correct
@@ -50,4 +65,4 @@ class Solution:
         return b
 ```
 
-*Generated on: 12/1/2026, 10:49:19 AM*
+*Generated on: 12/24/2026, 10:53:28 PM*
