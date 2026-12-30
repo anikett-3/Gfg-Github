@@ -1,6 +1,6 @@
 ## 01. Sort String
 
-The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/sort-a-string2943/1)
+The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/sort-a-string2943/1?source=explore)
 
 ### Problem Description
 
@@ -33,9 +33,21 @@ s = "xzy"
 - **Expected Time Complexity:** O(|s|)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Python)
+
+- **Submitted:** 2026-12-30 23:11:25
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+class Solution:
+    def sortString(self, s: str) -> str:
+        return ''.join(sorted(s))
+```
+
+#### Solution 2 (Python)
 
 - **Submitted:** 2026-11-25 16:40:01
 - **Status:** Correct
@@ -47,4 +59,4 @@ class Solution:
         return ''.join(sorted(s))
 ```
 
-*Generated on: 11/25/2026, 4:42:44 PM*
+*Generated on: 12/30/2026, 11:13:46 PM*
