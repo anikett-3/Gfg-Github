@@ -33,11 +33,11 @@ b = 3, arr[] = [1, 2, 3, 4, 8]
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (2)
+### Accepted Solutions (3)
 
 #### Solution 1 (Python)
 
-- **Submitted:** 2026-12-24 22:51:27
+- **Submitted:** 2027-01-01 19:08:39
 - **Status:** Correct
 - **Marks:** 0
 
@@ -52,6 +52,21 @@ class Solution:
 
 #### Solution 2 (Python)
 
+- **Submitted:** 2026-12-24 22:51:27
+- **Status:** Correct
+- **Marks:** 0
+
+```python
+class Solution:
+    def solve(self, b: int, arr: list[int]) -> int:
+        for num in arr:
+            if num == b:
+                b *= 2
+        return b
+```
+
+#### Solution 3 (Python)
+
 - **Submitted:** 2026-12-01 10:48:40
 - **Status:** Correct
 - **Marks:** 1
@@ -65,4 +80,4 @@ class Solution:
         return b
 ```
 
-*Generated on: 12/24/2026, 10:53:28 PM*
+*Generated on: 1/1/2027, 7:11:34 PM*
